@@ -1,0 +1,28 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Runtime SQLite database & local agent config/logs
+data/*.db
+data/*.db-wal
+data/*.db-shm
+logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+HUONG_DAN_SU_DUNG.md
